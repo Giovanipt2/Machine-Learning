@@ -13,5 +13,6 @@ dependencies = [
     "scikit-optimize>=0.10.2",
     "seaborn>=0.13.2",
     "shap>=0.52.0",
+    "surprise>=0.1",
     "xgboost>=3.4.1",
 ]
