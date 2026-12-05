@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Environments
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
+
+# Large data and model artifacts (downloaded by scripts or from the GitHub Release)
+**/checkpoints/
+**/patches/
+**/features/
+**/camelyon17_v1.0/*
+!**/camelyon17_v1.0/metadata.csv
+!**/camelyon17_v1.0/RELEASE_v1.0.txt
+**/movielens/
