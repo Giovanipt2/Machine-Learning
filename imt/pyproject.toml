@@ -1,0 +1,18 @@
+[project]
+name = "advanced-machine-learning"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "ipython>=9.17.1",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.3",
+    "pandas>=3.0.6",
+    "pgmpy>=1.1.2",
+    "scikit-optimize>=0.10.2",
+    "seaborn>=0.13.2",
+    "shap>=0.52.0",
+    "surprise>=0.1",
+    "xgboost>=3.4.1",
+]
