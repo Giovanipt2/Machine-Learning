@@ -11,7 +11,7 @@ https://grouplens.org/datasets/movielens/
 
 Usage (from the repository root)::
 
-    uv run python advanced-ml-imt/03-recommender-systems/download_data.py
+    uv run python imt/03-recommender-systems/download_data.py
 """
 
 from __future__ import annotations
