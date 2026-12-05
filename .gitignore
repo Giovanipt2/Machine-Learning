@@ -24,4 +24,7 @@ wheels/
 **/camelyon17_v1.0/*
 !**/camelyon17_v1.0/metadata.csv
 !**/camelyon17_v1.0/RELEASE_v1.0.txt
-**/movielens/
+
+# MovieLens files (downloaded by download_data.py; the licence forbids redistribution)
+ML_movies.csv
+ML_ratings.csv
