@@ -125,6 +125,6 @@ Machine-Learning/
 All projects are coursework. The problem statements, datasets and starter code come from the courses; the implementations, experiments and analyses are ours.
 
 - **UNICAMP, MC886 Machine Learning** (Prof. Marcelo da Silva Reis), group work by **Giovani Mambrim Leme**, Pietro Fernandes Magaldi and Rafael Martins Ruas.
-- **IMT Mines Alès, Advanced Machine Learning** (Nicolas Sutton-Charani, Andon Tchechmedjiev). Ensemble learning and recommender systems by **Giovani Mambrim Leme**. The occupancy Bayesian network was group G12: Giovani Mambrim Leme, Yanis Blot--EL Mazouzi, Abdelbasset El Hamrit and Dhruv Gupta. The data-loading and scoring helpers of that notebook were supplied by the lecturer.
+- **IMT Mines Alès, Advanced Machine Learning** (Prof. Nicolas Sutton-Charani, Prof. Andon Tchechmedjiev). Ensemble learning and recommender systems by **Giovani Mambrim Leme**. The occupancy Bayesian network was group G12: Giovani Mambrim Leme, Yanis Blot--EL Mazouzi, Abdelbasset El Hamrit and Dhruv Gupta. The data-loading and scoring helpers of that notebook were supplied by the lecturer.
 
 Datasets: [UCI Bike Sharing](https://archive.ics.uci.edu/dataset/275/bike+sharing+dataset), [MNIST-C](https://github.com/google-research/mnist-c), [Camelyon17-WILDS](https://wilds.stanford.edu/datasets/#camelyon17), [UCI Room Occupancy Estimation](https://doi.org/10.24432/C5P605) (CC BY 4.0), [MovieLens](https://grouplens.org/datasets/movielens/) (GroupLens Research), and scikit-learn's diabetes, wine and breast cancer datasets.
